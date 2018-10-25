@@ -17,4 +17,6 @@ QUIT;
 
 systemctl unset-environment MYSQLD_OPTS  
 systemctl restart mysqld  
-exit
+exit  
+
+/usr/sbin/ambari-admin-password-reset  
